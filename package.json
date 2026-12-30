@@ -1,0 +1,25 @@
+{
+  "name": "ci-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atharvasuryawanshi-09/node-ci-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/atharvasuryawanshi-09/node-ci-project/issues"
+  },
+  "homepage": "https://github.com/atharvasuryawanshi-09/node-ci-project#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
