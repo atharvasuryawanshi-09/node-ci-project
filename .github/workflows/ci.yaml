@@ -30,7 +30,7 @@ jobs:
 
       #step 5: Build Docker images
       - name: build docker image
-        run: docker build -t node-ci-project:{{ github.sha }} .
+        run: docker build -t node-ci-project:${{ github.sha }} .
 
       #step 6: check docker image
       - name: check docker images
