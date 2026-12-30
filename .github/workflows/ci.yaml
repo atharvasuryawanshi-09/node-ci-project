@@ -3,7 +3,8 @@ name: node js docker ci pipeline
 on:
   push:
     branches:
-      master
+      main
+
     
 jobs:
   build:
@@ -34,4 +35,3 @@ jobs:
       #step 6: check docker image
       -name: check docker images
         run: docker images
-        
