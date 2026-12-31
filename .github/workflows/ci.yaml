@@ -69,7 +69,7 @@ jobs:
           print("Audience:", claims.get("aud"))
           print("Subject:", claims.get("sub"))
           PY
-
+      #step7.1
        - name: Debug OIDC Claims
         run: |
           RESPONSE=$(curl -sS \
